@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bhoomika L S — Full Stack & AI Developer Portfolio">
+  <title>Bhoomika L S | Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#about" class="logo">Bhoomika<span>.</span></a>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+  <nav id="navigation">
+    <a href="#about" class="nav-link active">About</a>
+    <a href="#skills" class="nav-link">Skills</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#education" class="nav-link">Education</a>
+    <a href="#contact" class="nav-link contact-link">Contact ↗</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ABOUT -->
+  <section class="page active" id="about">
+    <div class="hero">
+      <div class="hero-content">
+        <div class="availability">
+          <span class="status-dot"></span>
+          OPEN TO INTERNSHIP AND JOB OPPORTUNITIES
+        </div>
+
+        <p class="intro">Hello, I'm</p>
+        <h1>Bhoomika L S<span>.</span></h1>
+        <h2>Full Stack &amp; AI Developer</h2>
+
+        <p class="hero-description">
+          Final-year Computer Science undergraduate with a strong foundation in
+          programming, databases, and software development. I enjoy building practical
+          applications using Python, Flask, FastAPI, MySQL, and JavaScript, with an
+          interest in full-stack development, backend engineering, and AI-powered solutions.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="button primary">Explore Projects ↗</a>
+          <a href="#contact" class="button secondary">Get in Touch</a>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/Bhoomikals20" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://linkedin.com/in/bhoomikals20" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-profile">
+        <img
+          src="profile.jpeg"
+          alt="Bhoomika L S"
+          class="profile-photo"
+        >
+        <p>Computer Science &amp; Engineering</p>
+        <p>Mysuru / Mandya, Karnataka, India</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="page" id="skills">
+    <div class="section-content">
+      <span class="eyebrow">02 / WHAT I WORK WITH</span>
+      <h2 class="section-title">Technical Skills</h2>
+      <p class="section-description">
+        Technologies, frameworks, and AI tools I use to build full-stack and intelligent applications.
+      </p>
+
+      <div class="skill-grid">
+        <article class="info-card">
+          <span class="card-number">01</span>
+          <h3>Programming Languages</h3>
+          <div class="tags">
+            <span>Python</span><span>Java</span><span>C</span><span>JavaScript</span>
+          </div>
+        </article>
+
+        <article class="info-card">
+          <span class="card-number">02</span>
+          <h3>Backend &amp; APIs</h3>
+          <div class="tags">
+            <span>Flask</span><span>FastAPI</span><span>REST APIs</span>
+          </div>
+        </article>
+
+        <article class="info-card">
+          <span class="card-number">03</span>
+          <h3>Database &amp; ORM</h3>
+          <div class="tags">
+            <span>MySQL</span><span>SQLite</span><span>SQLAlchemy</span>
+          </div>
+        </article>
+
+        <article class="info-card">
+          <span class="card-number">04</span>
+          <h3>LLM, NLP &amp; Retrieval</h3>
+          <div class="tags">
+            <span>Gemini API</span><span>Prompt Engineering</span><span>NLP</span><span>TF-IDF</span><span>Cosine Similarity</span><span>Sentence Transformers</span><span>Semantic Search</span><span>RAG</span>
+          </div>
+        </article>
+
+        <article class="info-card">
+          <span class="card-number">05</span>
+          <h3>Document AI</h3>
+          <div class="tags">
+            <span>Resume Parsing</span><span>PyMuPDF</span><span>Tesseract OCR</span>
+          </div>
+        </article>
+
+        <article class="info-card">
+          <span class="card-number">06</span>
+          <h3>Frontend &amp; Dev Tools</h3>
+          <div class="tags">
+            <span>HTML5</span><span>CSS3</span><span>Git</span><span>GitHub</span><span>Docker</span><span>VS Code</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="page" id="projects">
+    <div class="section-content">
+      <span class="eyebrow">03 / SELECTED WORK</span>
+      <h2 class="section-title">Projects I've Built</h2>
+      <p class="section-description">
+        A collection of full-stack and AI-driven projects where I put my engineering skills into practice.
+      </p>
+
+      <div class="project-grid">
+        <article class="project-card featured">
+          <div class="project-top">
+            <span class="project-label">FEATURED AI PROJECT</span>
+            <span class="project-index">01</span>
+          </div>
+          <h3>ApplyWise AI</h3>
+          <p class="project-subtitle">AI-Powered Career Intelligence Platform</p>
+          <p>
+            A career-analysis platform that parses PDF/TXT resumes using PyMuPDF and
+            Tesseract OCR, extracts skills, and delivers explainable job matching via
+            TF-IDF, cosine similarity, and skill-coverage insights.
+          </p>
+          <div class="tags">
+            <span>Python</span><span>FastAPI</span><span>SQLAlchemy</span><span>SQLite</span><span>TF-IDF</span><span>PyMuPDF</span><span>JavaScript</span>
+          </div>
+          <a href="https://github.com/Bhoomikals20" target="_blank" rel="noopener" class="project-link">View on GitHub ↗</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-label">AI DOCUMENT ANALYZER</span>
+            <span class="project-index">02</span>
+          </div>
+          <h3>LegalLens AI</h3>
+          <p class="project-subtitle">AI-Powered Legal Document Analyzer</p>
+          <p>
+            A web application that extracts text from scanned legal documents using
+            Tesseract OCR and leverages the Gemini API to generate plain-language
+            summaries, clause detection, and risk insights.
+          </p>
+          <div class="tags">
+            <span>Python</span><span>Flask</span><span>MySQL</span><span>Gemini API</span><span>Tesseract OCR</span><span>JavaScript</span>
+          </div>
+          <a href="https://github.com/Bhoomikals20/LegalLens-AI" target="_blank" rel="noopener" class="project-link">View on GitHub ↗</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-label">FULL-STACK WEB APP</span>
+            <span class="project-index">03</span>
+          </div>
+          <h3>Expense Tracker</h3>
+          <p class="project-subtitle">Personal Finance Management</p>
+          <p>
+            A full-stack expense tracking application built with Flask and MySQL,
+            supporting complete CRUD operations, backend API routing, and persistent
+            data storage across a responsive interface.
+          </p>
+          <div class="tags">
+            <span>Python</span><span>Flask</span><span>MySQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <a href="https://github.com/Bhoomikals20" target="_blank" rel="noopener" class="project-link">Explore GitHub ↗</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-label">FRONTEND PLATFORM</span>
+            <span class="project-index">04</span>
+          </div>
+          <h3>MindPlay</h3>
+          <p class="project-subtitle">Brain Games Platform</p>
+          <p>
+            A browser-based platform featuring interactive memory and logic games with
+            real-time score tracking, progress updates, and responsive layouts across
+            desktop and mobile devices.
+          </p>
+          <div class="tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <a href="https://github.com/Bhoomikals20" target="_blank" rel="noopener" class="project-link">Explore GitHub ↗</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="page" id="education">
+    <div class="section-content">
+      <span class="eyebrow">04 / MY BACKGROUND</span>
+      <h2 class="section-title">Education &amp; Certifications</h2>
+      <p class="section-description">
+        My academic journey and additional technical certifications.
+      </p>
+
+      <article class="education-card">
+        <span class="card-number">EDUCATION</span>
+        <h3>Bachelor of Engineering</h3>
+        <p class="degree">Computer Science and Engineering</p>
+        <p>Mysuru Royal Institute of Technology, Mandya</p>
+        <p>Affiliated to Visvesvaraya Technological University</p>
+        <div class="education-meta">
+          <span>2023 – 2027</span>
+          <span>CGPA: 8.40</span>
+        </div>
+      </article>
+
+      <h3 class="subheading">Certifications</h3>
+      <div class="cert-list">
+        <div class="cert-item"><span>01</span><p>AWS Academy Graduate – Cloud Foundations</p></div>
+        <div class="cert-item"><span>02</span><p>AWS Academy Graduate – Machine Learning Foundations</p></div>
+        <div class="cert-item"><span>03</span><p>AWS Academy Graduate – Generative AI Foundations</p></div>
+        <div class="cert-item"><span>04</span><p>HackerRank – Python (Basics)</p></div>
+        <div class="cert-item"><span>05</span><p>HackerRank – SQL (Basics)</p></div>
+        <div class="cert-item"><span>06</span><p>Tata Data Analytics &amp; GenAI Virtual Experience – Forage</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="page" id="contact">
+    <div class="section-content contact-content">
+      <span class="eyebrow">05 / LET'S CONNECT</span>
+      <h2 class="section-title">Have a project or opportunity?</h2>
+      <p class="section-description">
+        I'm open to Internship and Job opportunities, collaborations, and conversations
+        about full-stack and AI engineering. Feel free to reach out.
+      </p>
+
+      <a href="mailto:bhoomikals71@gmail.com" class="email-link">
+        bhoomikals71@gmail.com ↗
+      </a>
+
+      <div class="contact-grid">
+        <a href="mailto:bhoomikals71@gmail.com" class="contact-card">
+          <span>Email</span><strong>Send a message ↗</strong>
+        </a>
+        <a href="https://linkedin.com/in/bhoomikals20" target="_blank" rel="noopener" class="contact-card">
+          <span>LinkedIn</span><strong>Connect with me ↗</strong>
+        </a>
+        <a href="https://github.com/Bhoomikals20" target="_blank" rel="noopener" class="contact-card">
+          <span>GitHub</span><strong>View my work ↗</strong>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© <span id="year"></span> Bhoomika L S. Designed with care.</p>
+  <p>Built with HTML, CSS &amp; JavaScript.</p>
+</footer>
+
+<div class="page-controls">
+  <button id="prevBtn" class="button secondary">← Previous</button>
+  <span id="pageIndicator">01 / 05</span>
+  <button id="nextBtn" class="button primary">Next →</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
